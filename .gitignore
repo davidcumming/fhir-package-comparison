@@ -1,0 +1,38 @@
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+.venv/
+venv/
+env/
+ENV/
+
+# Tooling and test residue
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local editor/project settings
+.idea/
+.vscode/
+
+# Local FHIR package inputs.
+# Put packages under packages/ or inputs/ while using the tool; do not commit them by default.
+packages/
+inputs/
+*.tgz
+*.tar
+*.tar.gz
+
+# Generated comparison reports
+fhir_package_profile_diff.csv
+fhir_package_profile_diff.json
+fhir_package_profile_diff.html
